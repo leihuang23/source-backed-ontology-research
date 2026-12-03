@@ -1,0 +1,148 @@
+{
+  "python": "3.12.13",
+  "host": "macOS-26.7.3-arm64-arm-64bit",
+  "cpu_count": 18,
+  "packages": {
+    "rdflib": null,
+    "pyshacl": null,
+    "owlrl": null
+  },
+  "results": {
+    "coverage": {
+      "expected": "pass",
+      "actual": "pass",
+      "detail": {
+        "initial_documents": 15,
+        "revised_documents": 5,
+        "source_characters": 296275,
+        "direct_context_characters": 36523,
+        "scheduled_windows": 93,
+        "all_characters_scheduled": true
+      },
+      "seconds": 0.0001
+    },
+    "unsupported_axiom_with_valid_quote": {
+      "expected": "fail",
+      "actual": "fail",
+      "detail": {
+        "same_quote": "A Restricted Permit is a Permit.",
+        "proposed": [
+          "RestrictedPermit",
+          "subClassOf",
+          "Prohibited"
+        ]
+      },
+      "seconds": 0.0
+    },
+    "turtle_valid": {
+      "expected": "pass",
+      "actual": "blocked",
+      "detail": "No module named 'rdflib'",
+      "seconds": 0.0
+    },
+    "turtle_invalid": {
+      "expected": "fail",
+      "actual": "blocked",
+      "detail": "No module named 'rdflib'",
+      "seconds": 0.0
+    },
+    "pinned_import": {
+      "expected": "pass",
+      "actual": "blocked",
+      "detail": "No module named 'rdflib'",
+      "seconds": 0.0
+    },
+    "missing_import": {
+      "expected": "incomplete",
+      "actual": "blocked",
+      "detail": "No module named 'rdflib'",
+      "seconds": 0.0
+    },
+    "shacl_real_violation": {
+      "expected": "fail",
+      "actual": "blocked",
+      "detail": "No module named 'rdflib'",
+      "seconds": 0.0
+    },
+    "shacl_real_pass": {
+      "expected": "pass",
+      "actual": "blocked",
+      "detail": "No module named 'rdflib'",
+      "seconds": 0.0
+    },
+    "shacl_vacuous": {
+      "expected": "incomplete",
+      "actual": "blocked",
+      "detail": "No module named 'rdflib'",
+      "seconds": 0.0
+    },
+    "competency_effective": {
+      "expected": "pass",
+      "actual": "blocked",
+      "detail": "No module named 'rdflib'",
+      "seconds": 0.0
+    },
+    "competency_delta_only": {
+      "expected": "fail",
+      "actual": "blocked",
+      "detail": "No module named 'rdflib'",
+      "seconds": 0.0
+    },
+    "owl2_dl_profile": {
+      "expected": "pass",
+      "actual": "blocked",
+      "detail": "Supply the pinned ROBOT JAR with --robot-jar",
+      "seconds": 0.0
+    },
+    "hermit_clean": {
+      "expected": "pass",
+      "actual": "blocked",
+      "detail": "Supply the pinned ROBOT JAR with --robot-jar",
+      "seconds": 0.0
+    },
+    "hermit_update_only": {
+      "expected": "pass",
+      "actual": "blocked",
+      "detail": "Supply the pinned ROBOT JAR with --robot-jar",
+      "seconds": 0.0
+    },
+    "hermit_baseline_conflict": {
+      "expected": "fail",
+      "actual": "blocked",
+      "detail": "Supply the pinned ROBOT JAR with --robot-jar",
+      "seconds": 0.0
+    },
+    "hermit_import_conflict": {
+      "expected": "fail",
+      "actual": "blocked",
+      "detail": "Supply the pinned ROBOT JAR with --robot-jar",
+      "seconds": 0.0
+    },
+    "validator_timeout": {
+      "expected": "timeout",
+      "actual": "timeout",
+      "detail": {
+        "deadline_seconds": 0.03
+      },
+      "seconds": 0.0346
+    },
+    "maintenance": {
+      "expected": "pass",
+      "actual": "pass",
+      "detail": {
+        "affected": [
+          "advice",
+          "rule",
+          "taxonomy"
+        ],
+        "rejected_edit": true,
+        "interrupted_then_retried": true,
+        "stale_rejected": true,
+        "rollback_verified": true,
+        "published": "1dd1e96daad43cf00f791cfadd5449545ce67eed8ae2b6e57fd4ea248f6e0b10"
+      },
+      "seconds": 0.0009
+    }
+  },
+  "wall_seconds": 0.0452
+}
